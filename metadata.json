@@ -1,0 +1,8 @@
+
+{
+  "name": "AccountTech Buddy",
+  "description": "A beautiful, web-native AI studio for generating text, images, and audio with a high-end aesthetic.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
